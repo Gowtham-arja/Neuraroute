@@ -1,6 +1,8 @@
 # NeuraRoute
 
-**An AI safety net for a night nurse who is watching many patients alone one that keeps working even when the internet, the laptop, and the phone all fail.**
+NeuraRoute is an AI-powered patient safety system designed to assist nurses in monitoring patients and responding to critical situations, even when internet connectivity or primary devices become unavailable.
+
+The system uses a multi-level architecture with cloud, laptop, mobile, and edge-device components to provide alternative execution paths during failures. It combines device telemetry, AI-assisted monitoring, and inter-device communication to improve reliability in resource-constrained healthcare environments.**
 
 ---
 
@@ -72,7 +74,7 @@ Run these once, in a terminal, inside the folder where you want the project.
 **Windows (PowerShell):**
 
 ```powershell
-git clone https://github.com/Sarath-Narendra/neuraroute.git
+git clone https://github.com/Gowtham-arja/Neuraroute.git
 cd neuraroute
 
 py -3.12 -m venv .venv               # create an isolated Python space
@@ -85,7 +87,7 @@ cd mobile; npm install; cd ..        # phone-app needs (optional)
 **macOS / Linux:**
 
 ```bash
-git clone https://github.com/Sarath-Narendra/neuraroute.git
+git clone https://github.com/Gowtham-arja/Neuraroute.git
 cd neuraroute
 
 python3 -m venv .venv
