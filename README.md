@@ -1,6 +1,6 @@
 # NeuraRoute
 
-**An AI safety net for a night nurse who is watching many patients alone — one that keeps working even when the internet, the laptop, and the phone all fail.**
+**An AI safety net for a night nurse who is watching many patients alone one that keeps working even when the internet, the laptop, and the phone all fail.**
 
 ---
 
