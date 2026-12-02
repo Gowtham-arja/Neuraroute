@@ -223,8 +223,8 @@ neuraroute/
 
 ## Technical architecture
 
-> _Detailed technical architecture — component diagram, message flow, and the message
-> formats — will be added here._
+<img width="800" height="533" alt="image" src="https://github.com/user-attachments/assets/df408200-4a09-422f-b927-21391079c611" />
+
 
 ---
 
