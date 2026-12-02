@@ -2,7 +2,7 @@
 
 NeuraRoute is an AI-powered patient safety system designed to assist nurses in monitoring patients and responding to critical situations, even when internet connectivity or primary devices become unavailable.
 
-The system uses a multi-level architecture with cloud, laptop, mobile, and edge-device components to provide alternative execution paths during failures. It combines device telemetry, AI-assisted monitoring, and inter-device communication to improve reliability in resource-constrained healthcare environments.**
+The system uses a multi-level architecture with cloud, laptop, mobile, and edge-device components to provide alternative execution paths during failures. It combines device telemetry, AI-assisted monitoring, and inter-device communication to improve reliability in resource-constrained healthcare environments.
 
 ---
 
